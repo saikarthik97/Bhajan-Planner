@@ -62,7 +62,7 @@ const aaradhana2026RawData = [
     dateSung: "2026-04-24",
     programme: "bhajans",
     startTime: "26:26",
-    singer: "Sri & Praneetha"
+    singer: "Sai Sri & Praneetha"
   },
   {
     name: "Hari Ananda Maya Jaya Narayana",
@@ -119,7 +119,7 @@ const aaradhana2026RawData = [
     dateSung: "2026-04-24",
     programme: "music",
     startTime: "18:08",
-    singer: "Sri & Praneetha"
+    singer: "Sai Sri & Praneetha"
   },
   {
     name: "Yennenno Janmala Bandham",
@@ -151,7 +151,7 @@ const aaradhana2026RawData = [
     dateSung: "2026-04-24",
     programme: "music",
     startTime: "39:21",
-    singer: "Sri Vidya, Yoshitha & Vani"
+    singer: "Vidya, Yoshitha & Vani"
   },
   {
     name: "Chandra Chooda Shiva Shankara Parvathi",
