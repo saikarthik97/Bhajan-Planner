@@ -14,6 +14,7 @@ const bhajansDatabase = [
   ...sankranthi2026,
   ...gurupoornima2026RawData,
   ...aaradhana2026RawData,
+  ...ganeshChaturthi2026RawData,
 ].map((bhajan, index) => ({ id: index + 1, ...bhajan }));
 
 const festivalDates = {
@@ -23,6 +24,7 @@ const festivalDates = {
   "2026-03-21": "Festival - Ramzan",
   "2026-04-24": "Festival - Aaradhana Mahotsavam",
   "2026-07-29": "Festival - Guru Poornima",
+  "2026-09-14": "Festival - Ganesh Chaturthi",
 };
 
 function getFestivalName(dateString) {

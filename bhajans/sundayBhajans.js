@@ -143,7 +143,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "18:27",
-    singer: "sahiti",
+    singer: "Sahiti",
   },
   {
     name: "Tum ho Shankara Daata Sai Shankara",
@@ -191,7 +191,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "38:04",
-    singer: "sahiti",
+    singer: "Sahiti",
   },
   {
     name: "Sharanu Ghosha Priyaney Ayyappa",
@@ -272,7 +272,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "34:07",
-    singer: "Harshitha & Sri",
+    singer: "Harshitha & Sai Sri",
   },
   {
     name: "Shiva(2) Shambho hara(2) Shambho Sai Shambho Shankara ",
@@ -280,7 +280,6 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "36:10",
-    // singers:'Rajesh'
   },
   {
     name: "Seeta Rakshaka Rama Doota",
@@ -706,7 +705,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "39:20",
-    singer: "Sowmya & Sri Vidya",
+    singer: "Sowmya & Vidya",
   },
   {
     name: "Rama Lakshmana Janaki Jai Bolo Hanuman Ki",
@@ -860,7 +859,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "13:46",
-    singer: "Chandini, Sri & Sai Harshitha",
+    singer: "Chandini, Sai Sri & Sai Harshitha",
   },
   {
     name: "Giridhari Murari Govinda",
@@ -1157,7 +1156,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "15:53",
-    singer: "Sai Harshitha & Sri"
+    singer: "Sai Harshitha & Sai Sri"
   },
   {
     name: "Veera Dheera Shoora Hanuman Ki Jai",
@@ -1238,7 +1237,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "7:33",
-    singer: 'Sri Vidya'
+    singer: 'Vidya'
   },
   {
     name: "Govinda Gopala Jaya",
@@ -1375,7 +1374,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "23:26",
-    singer: 'Sri Vidya & Vani',
+    singer: 'Vidya & Vani',
   },
    {
     name: "Sarva Dharma Swaroopa Sai",
@@ -1561,7 +1560,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "13:21",
-    singer: "sahiti"
+    singer: "Sahiti"
   },
    {
     name: "Premamrutha Barsaao baba",
@@ -1682,7 +1681,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "18:36",
-    singer: "sahiti"
+    singer: "Sahiti"
   },
    {
     name: "Sundara Vadana Sarasija Nayana",
@@ -1732,7 +1731,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "0:05",
-    singer: "sahiti"
+    singer: "Sahiti"
   },
   {
     name: "Hey Shyama Sundara Hey Sai Sundara",
@@ -1888,7 +1887,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "15:23",
-    singer: "sahiti"
+    singer: "Sahiti"
   },
   {
     name: "Prem Eshwar Hai Eshwari Prem Hai",
@@ -1989,7 +1988,7 @@ const sundayBhajansRawData = [
     name: "Jai Sairam Jai Sairam",
     day: "Sunday",
     dateSung: "2026-07-12",
-    singers: "Sruthi & Vathsalya"
+    singers: "Sai Shruthi & Vathsalya"
   },
   {
     name: "Hey Viswa Pala Gopala",
@@ -2099,6 +2098,276 @@ const sundayBhajansRawData = [
     dateSung: "2026-08-02",
     startTime: "39:36",
     singers: "Abhishek & Swaroop"
+  },
+  //23rd Aug 2026 Eve
+  {
+    name: "Jaya ho(2) mooshika Vaahana",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "0:39",
+    singer: "Lal"
+  },
+  {
+    name: "Jaya Guru Omkaara Sadguru Omkaara",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "4:04",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Mangala Shubhakari Maata Maheshwari",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "8:27",
+    singer: "Lavanya"
+  },
+  {
+    name: "Kaanha Kanhaiyya Bansi Adhariya",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "11:58",
+    singer: "Sai Karthik"
+  },
+  {
+    name: "Arunachala Shiva (3) Arunashiva",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "16:34",
+    singer: "Abhishek"
+  },
+  {
+    name: "Patita Pavana Ram",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "21:24",
+    singers: "Lavanya & Vani"
+  },
+  {
+    name: "Sai Narayana Narayana",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "25:16",
+    singer: "Sridhar"
+  },
+  {
+    name: "Yuga Yuga Ke Avataraa Sai Rama Sai Krishna Sai Baba",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "27:34",
+    singer: "Venu"
+  },
+  {
+    name: "Radhe(3)shyam Rakumayi Vittala",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "32:08"
+  },
+  {
+    name: "Yadukula Nandana Srihari Madhava",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "34:58",
+    singer: "Eshwar"
+  },
+  {
+    name: "Narayana hari Nama bhajore",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "36:54",
+    singer: "Lavanya"
+  },
+  {
+    name: "Neela kanta neeleshwara Bhole Bhandari",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "39:34",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Hara Hara Mahadeva SatyaSai Mahadeva",
+    day: "Sunday",
+    dateSung: "2026-08-23",
+    startTime: "43:10",
+    singer: "Lal"
+  },
+
+  // 20th Sep 2026 - YouTube: https://youtu.be/l1cIqdrsiy4
+  {
+    name: "Vigneshwara Vinayaka",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "0:40",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Sheetala Charanam Komala Charanam",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "5:40",
+    singer: "Sai Shruthi & Vathsalya"
+  },
+  {
+    name: "Janani Sai Devi Dayamayi",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "9:51",
+    singer: "Venu"
+  },
+  {
+    name: "Koti Pranaam Shata koti Pranaam",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "13:23",
+    singer: "Lavanya"
+  },
+  {
+    name: "Sai Kanhaiyya Sai Kanhaiyya",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "18:07",
+    singer: "Ganapathi"
+  },
+  {
+    name: "Rama Krishna Tumaho Jayaram Jayaram",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "22:02",
+    singer: "Vani & Praneetha"
+  },
+  {
+    name: "Jaya Rama Janani Rama",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "26:19",
+    singer: "Sai Karthik"
+  },
+  {
+    name: "Krishna Murari Gopala Krishna Krishna Sai Gopala",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "29:25",
+    singer: "Yoshitha & Vani"
+  },
+  {
+    name: "Nanda Nandana Govinda Narayana",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "32:52",
+    singer: "Sridhar"
+  },
+  {
+    name: "Shankara (2) Sadashiva",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "35:18",
+    singer: "Geetha, Jyothi & Eshwari"
+  },
+  {
+    name: "Hey nanda Nanda Gopala Ananda Nanda Gopala",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "37:23",
+    singer: "Eshwar"
+  },
+  {
+    name: "Bhajaman Narayan Narayan Narayan",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "39:21",
+    singer: "Lal"
+  },
+  {
+    name: "Radheshyam Panduranga Vittale Rakumayi",
+    day: "Sunday",
+    dateSung: "2026-09-20",
+    startTime: "41:58",
+    singer: "Venu & A.Srinivas"
+  },
+
+  // 27th Sep 2026 - YouTube: https://youtu.be/yst4LOMglkI
+  {
+    name: "Sundara Sundara Vinayaka",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "0:40",
+    singer: "Lavanya"
+  },
+  {
+    name: "Chitavatitata Vishala Sundara Sai",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "4:50",
+    singer: "Lal"
+  },
+  {
+    name: "Sangeeta Vaani Veenapaani",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "10:40",
+    singer: "Geetha & Jyothi"
+  },
+  {
+    name: "Jaya Pandarinatha Panduranga Pundaleeka Varada",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "13:30",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Keshava Madhava Jaya Deva Madhusudana",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "20:41",
+    singer: "Vathsalya & Vani"
+  },
+  {
+    name: "Govinda Hare Gopala Hare",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "24:27",
+    singer: "Sai Karthik"
+  },
+  {
+    name: "Beda paar Karo Mere Sai",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "28:51",
+    singer: "Lavanya"
+  },
+  {
+    name: "Prabhuramachandra Ke Doota",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "32:38",
+    singer: "Sridhar"
+  },
+  {
+    name: "Raghupatey Sri Ramachandra Raghava Dayanidhe",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "36:20",
+    singer: "Vani & Vathsalya"
+  },
+  {
+    name: "Hey Vishwapaala Gopala",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "39:14",
+    singer: "Eshwar"
+  },
+  {
+    name: "Shambho Shiva Shankara",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "41:28",
+    singer: "Lal"
+  },
+  {
+    name: "Sundara Shyama Murari Sai",
+    day: "Sunday",
+    dateSung: "2026-09-27",
+    startTime: "43:44",
+    singer: "A.Srinivas"
   },
 
 ]

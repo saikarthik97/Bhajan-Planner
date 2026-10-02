@@ -40,7 +40,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-01-01",
     startTime: "12:45",
-    singer: 'Sri & Sai Harshitha'
+    singer: 'Sai Sri & Sai Harshitha'
   },
   {
     name: "Radhe(3) Radhe Govinda",
@@ -626,7 +626,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-04-16",
     startTime: "11:27",
-    singer: 'Praneetha & Sri'
+    singer: 'Praneetha & Sai Sri'
   },
    {
     name: "Bhajare Rama Charan",
@@ -674,7 +674,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-04-16",
     startTime: "35:22",
-    singer: 'Praneetha & Sri'
+    singer: 'Praneetha & Sai Sri'
   },
    {
     name: "Padmanabha Narayana",
@@ -804,7 +804,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-05-21",
     startTime: "0:01",
-    singer: 'sahiti'
+    singer: 'Sahiti'
   },
    {
     name: "Eshwar Allah Terenam Sai Terenam",
@@ -835,7 +835,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-05-21",
     startTime: "15:25",
-    singer: 'sahiti & Praneetha'
+    singer: 'Sahiti & Praneetha'
   },
   {
     name: "Bolo Narayana Jai(2) Vittala",
@@ -876,7 +876,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-05-28",
     startTime: "4:32",
-    singer: 'sahiti'
+    singer: 'Sahiti'
   },
   {
     name: "Omkaara Bheejaakshari Saishwari",
@@ -948,7 +948,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-05-28",
     startTime: "40:46",
-    singer: 'sahiti & Yoshitha'
+    singer: 'Sahiti & Yoshitha'
   },
   {
     name: "Sarvadharma Priya Deva",
@@ -992,7 +992,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-06-04",
     startTime: "19:34",
-    singer: 'sahiti'
+    singer: 'Sahiti'
   },
    {
     name: "Dayakaro Sai Narayana",
@@ -1066,7 +1066,7 @@ const thursdayBhajansRawData = [
     name: "Dayakaro Shiva Gangadhari",
     day: "Thursday",
     dateSung: "2026-06-11",
-    singer: "sahiti"
+    singer: "Sahiti"
   },
   {
     name: "Sundara Shyama Murari Sai",
@@ -1102,7 +1102,7 @@ const thursdayBhajansRawData = [
     name: "Allah Allah Karopukar",
     day: "Thursday",
     dateSung: "2026-06-11",
-    singer: "sahiti"
+    singer: "Sahiti"
   },
   {
     name: "Patita Pavana Ram",
@@ -1547,7 +1547,7 @@ const thursdayBhajansRawData = [
     day: "Thursday",
     dateSung: "2026-08-13",
     startTime: "0:36",
-    singer: "Sai Sruthi"
+    singer: "Sai Shruthi"
   },
   {
     name: "Tumaho Anatha Natha Bhagawan",
