@@ -1627,4 +1627,90 @@ const thursdayBhajansRawData = [
     singer: "Sai Karthik"
   },
 
+  // 1st Oct 2026
+  {
+    name: "Mangala Dayaka Hey Gananatha",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "0:16",
+    singer: "Lal"
+  },
+  {
+    name: "Gurupadavanana Shatavandana",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "3:48",
+    singer: "Lavanya"
+  },
+  {
+    name: "Jai (3) Sai Maa Hey Sai Saraswati Maa",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "7:17",
+    singer: "Swaroop"
+  },
+  {
+    name: "Dayabhi Rama Janaki Rama",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "13:45",
+    singer: "Sunitha"
+  },
+  {
+    name: "Gopala Govinda Govinda Harey Murare",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "17:57",
+    singer: "Eshwar"
+  },
+  {
+    name: "Dhim Dhim Dhimi Dhimi Natana Shiva",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "21:40",
+    singer: "Jyothi & Lalitha"
+  },
+  {
+    name: "Jaya Jaya Krishna Yadunandana",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "24:33",
+    singer: "Lal"
+  },
+  {
+    name: "Govinda Govinda Gaayirey Bhajo",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "28:09",
+    singer: "Vani & Yoshitha"
+  },
+  {
+    name: "Sairam Ghanashyam Bhagawan Tumhaara Naam",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "32:33",
+    singer: "Swaroop"
+  },
+  {
+    name: "Jai Hari Bol Jai Seetaram",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "37:10",
+    singer: "Chamundeshwari"
+  },
+  {
+    name: "Harey Murare Sairam Harey Murare Ram",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "40:55",
+    singer: "Sridhar"
+  },
+  {
+    name: "Vanamali Vasudeva Jaganmohana",
+    day: "Thursday",
+    dateSung: "2026-10-01",
+    startTime: "44:47",
+    singer: "Lavanya"
+  },
+
 ];

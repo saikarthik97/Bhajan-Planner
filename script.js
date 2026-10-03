@@ -231,6 +231,27 @@ const GENTS_SINGERS = new Set([
 let currentSingerFilter = null;
 let currentSingerResults = [];
 
+// Groups of singers that should stay combined as a single dropdown entry
+// instead of being split into individual names (order of members doesn't matter).
+const SPECIAL_SINGER_GROUPS = [
+  { key: "eshwari,geetha,jyothi", display: "Geetha,Jyothi & Eshwari" },
+];
+
+function splitSingerNames(raw) {
+  return raw.split(/[&,]/).map((s) => s.trim()).filter(Boolean);
+}
+
+// Returns the singer name(s) a bhajan should be filed under: the combined
+// display name for a special group, or each individual name otherwise.
+function getBhajanSingerEntries(bhajan) {
+  const raw = (bhajan.singers || bhajan.singer || "").trim();
+  if (!raw) return [];
+  const names = splitSingerNames(raw);
+  const key = names.map((n) => n.toLowerCase()).sort().join(",");
+  const special = SPECIAL_SINGER_GROUPS.find((g) => g.key === key);
+  return special ? [special.display] : names;
+}
+
 function populateSingerDropdown() {
   const gentsSelect = document.getElementById("singerFilterGents");
   const ladiesSelect = document.getElementById("singerFilterLadies");
@@ -238,11 +259,7 @@ function populateSingerDropdown() {
 
   const allSingers = new Set();
   bhajansDatabase.forEach((bhajan) => {
-    if (bhajan.singers && bhajan.singers.trim()) {
-      allSingers.add(bhajan.singers.trim());
-    } else if (bhajan.singer && bhajan.singer.trim()) {
-      bhajan.singer.split(/[&,]/).map((s) => s.trim()).filter(Boolean).forEach((s) => allSingers.add(s));
-    }
+    getBhajanSingerEntries(bhajan).forEach((s) => allSingers.add(s));
   });
 
   Array.from(allSingers)
@@ -275,14 +292,11 @@ function onSingerDropdownChange(changed) {
 }
 
 function filterBhajansBySinger(singerName) {
+  const target = singerName.toLowerCase();
   return bhajansDatabase
     .filter((bhajan) => {
       if (bhajan.dateSung === "2026-04-24") return false;
-      if (bhajan.singers) return bhajan.singers.trim().toLowerCase() === singerName.toLowerCase();
-      if (bhajan.singer) {
-        return bhajan.singer.split(/[&,]/).map((s) => s.trim().toLowerCase()).includes(singerName.toLowerCase());
-      }
-      return false;
+      return getBhajanSingerEntries(bhajan).some((s) => s.toLowerCase() === target);
     })
     .sort((a, b) => (a.dateSung < b.dateSung ? 1 : a.dateSung > b.dateSung ? -1 : 0));
 }

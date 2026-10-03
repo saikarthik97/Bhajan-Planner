@@ -17,4 +17,5 @@ const bhajanYoutubeLinks = [
   { date: "2026-09-14", url: "https://youtu.be/dqT63_amSQM" },
   { date: "2026-09-20", url: "https://youtu.be/l1cIqdrsiy4" },
   { date: "2026-09-27", url: "https://youtu.be/yst4LOMglkI" },
+  { date: "2026-10-01", url: "https://youtu.be/_1dCxXAH2g8" },
 ];
