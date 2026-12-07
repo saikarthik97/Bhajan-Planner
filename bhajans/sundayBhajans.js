@@ -3,6 +3,7 @@
     day: "",
     dateSung: "",
     startTime: "",
+    gender: "M",   // M = gents (incl. gents duets), F = ladies (incl. ladies duets)
     singer: ''
   },*/
 
@@ -14,6 +15,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "0:30",
+    gender: "M",
     singer: "Lal",
   },
   {
@@ -22,6 +24,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "4:30",
+    gender: "F",
     singer: "Sunitha",
   },
   {
@@ -30,6 +33,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "8:32",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -38,6 +42,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "12:50",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -46,6 +51,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "18:36",
+    gender: "M",
     singer: "Shantha Krishna",
   },
   {
@@ -54,6 +60,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "23:15",
+    gender: "F",
     singer: "Gayathri",
   },
   {
@@ -62,6 +69,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "27:36",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -70,6 +78,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "32:30",
+    gender: "F",
     singer: "Vani & Praneetha",
   },
   {
@@ -78,6 +87,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "36:47",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -86,6 +96,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "40:42",
+    gender: "F",
     singer: "Vathsalya & Sai Shruthi & Harshitha",
   },
   {
@@ -94,6 +105,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-12-28",
     startTime: "43:08",
+    gender: "M",
     singer: "Swaroop",
   },
   // 30th Nov 2025 - Audio: audios/30th+Nov+2025.mp3
@@ -103,6 +115,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "0:00",
+    gender: "M",
     singer: "Sai Karthik",
   },
   {
@@ -111,6 +124,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "3:09",
+    gender: "F",
     singer: "Vathsalya & Chandini & Yoshitha",
   },
   {
@@ -119,6 +133,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "6:03",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -127,6 +142,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "10:21",
+    gender: "F",
     singer: "Sunitha",
   },
   {
@@ -135,6 +151,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "14:20",
+    gender: "M",
     singer: "Sharat",
   },
   {
@@ -143,6 +160,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "18:27",
+    gender: "F",
     singer: "Sahiti",
   },
   {
@@ -151,6 +169,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "22:57",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -159,6 +178,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "26:20",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -167,6 +187,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "30:11",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -175,6 +196,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "32:48",
+    gender: "F",
     singer: "Vathsalya & Chandini & Yoshitha",
   },
   {
@@ -183,6 +205,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "35:58",
+    gender: "M",
     singer: "Sharat",
   },
   {
@@ -191,6 +214,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "38:04",
+    gender: "F",
     singer: "Sahiti",
   },
   {
@@ -199,6 +223,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-11-30",
     startTime: "42:00",
+    gender: "M",
     singer: "G.Srinivas",
   },
   // 4th Jan 2026 - Audio: audios/4th Jan 2026.mp3
@@ -208,6 +233,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "0:29",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -216,6 +242,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "3:32",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -224,6 +251,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "7:46",
+    gender: "F",
     singer: "Sunitha",
   },
   {
@@ -232,6 +260,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "12:31",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -240,6 +269,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "19:05",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   {
@@ -248,6 +278,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "22:52",
+    gender: "M",
     singer: "Shantha Krishna",
   },
   {
@@ -256,6 +287,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "28:02",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -264,6 +296,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "31:51",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -272,6 +305,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "34:07",
+    gender: "F",
     singer: "Harshitha & Sai Sri",
   },
   {
@@ -287,6 +321,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "39:20",
+    gender: "F",
     singer: "Sunitha",
   },
   {
@@ -295,6 +330,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-04",
     startTime: "41:22",
+    gender: "M",
     singer: "Venu",
   },
   //19th Oct 2025
@@ -304,6 +340,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "01:36",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -312,6 +349,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "04:19",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -320,6 +358,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "07:25",
+    gender: "M",
     singer: "Venu",
   },
   {
@@ -328,6 +367,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "10:55",
+    gender: "F",
     singer: "Chandini & Harshitha",
   },
   {
@@ -336,6 +376,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "14:36",
+    gender: "M",
     singer: "Lal",
   },
   {
@@ -344,6 +385,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "20:32",
+    gender: "F",
     singer: "Vani & Yoshitha",
   },
   {
@@ -352,6 +394,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "23:33",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -360,6 +403,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "26:13",
+    gender: "F",
     singer: "Sai Harshitha & Ravali",
   },
   {
@@ -368,6 +412,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "29:55",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -376,6 +421,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "33:55",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   {
@@ -384,6 +430,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "37:13",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -392,6 +439,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "39:28",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -400,6 +448,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-10-19",
     startTime: "43:06",
+    gender: "M",
     singer: "G.Srinivas",
   },
   //31st August 2025
@@ -409,6 +458,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "0:00",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -417,6 +467,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "4:31",
+    gender: "F",
     singer: "Vathsalya & Sai Shruthi",
   },
   {
@@ -425,6 +476,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "6:54",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -433,6 +485,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "10:35",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -441,6 +494,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "14:42",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -449,6 +503,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "18:16",
+    gender: "F",
     singer: "Vani & Vathsalya",
   },
   {
@@ -457,6 +512,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "20:58",
+    gender: "M",
     singer: "Venu",
   },
   {
@@ -465,6 +521,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "24:24",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   {
@@ -473,6 +530,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "26:24",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -481,6 +539,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "30:03",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -489,6 +548,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "34:21",
+    gender: "M",
     singer: "Venu",
   },
   {
@@ -497,6 +557,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-08-31",
     startTime: "38:26",
+    gender: "M",
     singer: "Abhishek",
   },
   //21st September 2025 Add
@@ -506,6 +567,7 @@ const sundayBhajansRawData = [
     shruthi: { gents: "4P", ladies: "1P" },
     dateSung: "2025-09-21",
     startTime: "0:00",
+    gender: "F",
     singer: "Vathsalya & Sai Shruthi",
   },
   {
@@ -514,6 +576,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "2:18",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -529,6 +592,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "9:56",
+    gender: "M",
     singer: "Lal",
   },
   {
@@ -537,6 +601,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "14:32",
+    gender: "F",
     singer: "Sunitha",
   },
   {
@@ -545,6 +610,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "16:49",
+    gender: "M",
     singer: "Sai Karthik",
   },
   {
@@ -553,6 +619,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "21:22",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   {
@@ -560,6 +627,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "24:10",
+    gender: "M",
     singer: "Venu",
   },
   {
@@ -568,6 +636,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "26:22",
+    gender: "F",
     singer: "Sai Harshitha & Ravali",
   },
   {
@@ -576,6 +645,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "30:22",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -584,6 +654,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "32:32",
+    gender: "F",
     singer: "Surekha & Praneetha",
   },
   {
@@ -592,6 +663,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "35:53",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -600,6 +672,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "40:24",
+    gender: "F",
     singer: "Yoshitha & Vani",
   },
   {
@@ -608,6 +681,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2025-09-21",
     startTime: "43:15",
+    gender: "F",
     singer: "Lavanya",
   },
   //11th January 2026
@@ -617,6 +691,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "0:00",
+    gender: "M",
     singer: "Abhiram",
   },
   {
@@ -625,6 +700,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "3:13",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -633,6 +709,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "6:39",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -641,6 +718,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "11:40",
+    gender: "F",
     singer: "Gayathri",
   },
   {
@@ -649,6 +727,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "16:26",
+    gender: "M",
     singer: "Shantha Krishna",
   },
   {
@@ -657,6 +736,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "20:20",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   {
@@ -665,6 +745,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "23:40",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -673,6 +754,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "26:49",
+    gender: "F",
     singer: "Vathsalya & Chandini",
   },
   {
@@ -681,6 +763,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "29:51",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -689,6 +772,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "31:52",
+    gender: "F",
     singer: "Vani & Praneetha",
   },
   {
@@ -697,6 +781,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "35:36",
+    gender: "M",
     singer: "Abhiram",
   },
   {
@@ -705,6 +790,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "39:20",
+    gender: "F",
     singer: "Sowmya & Vidya",
   },
   {
@@ -713,6 +799,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-01-11",
     startTime: "41:39",
+    gender: "M",
     singer: "Swaroop",
   },
   //18th Jan 2026
@@ -722,6 +809,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "0:00",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -730,6 +818,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "3:32",
+    gender: "F",
     singer: "Gayathri",
   },
   {
@@ -738,6 +827,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "8:52",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -746,6 +836,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "12:45",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -754,6 +845,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "17:32",
+    gender: "F",
     singer: "Sai Shruthi & Vathsalya",
   },
   {
@@ -762,6 +854,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "20:45",
+    gender: "M",
     singer: "Ganapathi",
   },
   {
@@ -770,6 +863,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "25:57",
+    gender: "M",
     singer: "Sai Karthik",
   },
   {
@@ -778,6 +872,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "30:32",
+    gender: "F",
     singer: "Chandini & Praneetha",
   },
   {
@@ -786,6 +881,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "34:38",
+    gender: "M",
     singer: "Charan",
   },
   {
@@ -794,6 +890,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "36:56",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -802,6 +899,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "40:17",
+    gender: "M",
     singer: "Shantha Krishna",
   },
   {
@@ -810,6 +908,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-01-18",
     startTime: "44:06",
+    gender: "M",
     singer: "G.Srinivas",
   },
   //1st February 2026
@@ -819,6 +918,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "0:01",
+    gender: "M",
     singer: "Lal",
   },
   {
@@ -827,6 +927,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "2:13",
+    gender: "F",
     singer: "Sunitha",
   },
   {
@@ -835,6 +936,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "4:08",
+    gender: "M",
     singer: "Sai Karthik",
   },
   {
@@ -843,6 +945,7 @@ const sundayBhajansRawData = [
     day: "sunday ",
     dateSung: "2026-02-01",
     startTime: "8:00",
+    gender: "F",
     singer: "Praneetha & Vani",
   },
   {
@@ -851,6 +954,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "11:20",
+    gender: "M",
     singer: "Venu",
   },
   {
@@ -859,6 +963,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "13:46",
+    gender: "F",
     singer: "Chandini, Sai Sri & Sai Harshitha",
   },
   {
@@ -867,6 +972,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "18:08",
+    gender: "M",
     singer: "Sridhar",
   },
   {
@@ -875,6 +981,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "20:44",
+    gender: "M",
     singer: "Abhishek",
   },
   {
@@ -883,6 +990,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "23:30",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -891,6 +999,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "26:39",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -899,6 +1008,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "29:20",
+    gender: "M",
     singer: "Shantha Krishna",
   },
   {
@@ -907,6 +1017,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "32:00",
+    gender: "M",
     singer: "Lal",
   },
   {
@@ -915,6 +1026,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "33:55",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -923,6 +1035,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-02-01",
     startTime: "38:02",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   // 1st March 2026
@@ -932,6 +1045,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "0:01",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -939,6 +1053,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "4:30",
+    gender: "F",
     singer: "Harshitha & Chandini",
   },
   {
@@ -947,6 +1062,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "8:15",
+    gender: "M",
     singer: "Sai Karthik",
   },
   {
@@ -954,6 +1070,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "12:47",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -962,6 +1079,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "17:22",
+    gender: "M",
     singer: "Charan",
   },
   {
@@ -970,6 +1088,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "21:30",
+    gender: "F",
     singer: "Praneetha & Chandini",
   },
   {
@@ -978,6 +1097,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "25:56",
+    gender: "M",
     singer: "Eshwar",
   },
   {
@@ -985,6 +1105,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "28:17",
+    gender: "F",
     singer: "Gayathri",
   },
   {
@@ -992,6 +1113,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "32:10",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -999,6 +1121,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "37:25",
+    gender: "F",
     singer: "Yoshitha & Sai Shruthi",
   },
   {
@@ -1006,6 +1129,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "39:28",
+    gender: "M",
     singer: "Lal",
   },
   {
@@ -1013,6 +1137,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-01",
     startTime: "41:42",
+    gender: "F",
     singers: "Gayathri & Lavanya",
   },
   //8 mar 2026
@@ -1024,6 +1149,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "0:01",
+    gender: "M",
     singer: 'A.Srinivas'
   },
   {
@@ -1034,6 +1160,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "5:08",
+    gender: "F",
     singer: 'Vathsalya & Sai Harshitha'
   }, {
     name: "Jagadhodharini Mata Durga ",
@@ -1043,6 +1170,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "8:08",
+    gender: "M",
     singer: 'G.Srinivas'
   }, {
     name: "Sai narayana (2) Mangala Naam",
@@ -1052,6 +1180,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "12:22",
+    gender: "F",
     singer: 'Yoshitha & Vani'
   }, {
     name: "Antaryaami Sai",
@@ -1061,6 +1190,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "16:00",
+    gender: "M",
     singer: 'Abhishek'
   }, {
     name: "Shiridi Sai parti sai Humko Deejo",
@@ -1070,6 +1200,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "21:48",
+    gender: "F",
     singer: 'Chandini & Harshitha'
   }, {
     name: "Gopala giridhara Baala",
@@ -1079,6 +1210,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "26:32",
+    gender: "M",
     singer: 'Eshwar'
   }, {
     name: "Jaya ho Sairam(2)",
@@ -1088,6 +1220,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "30:09",
+    gender: "F",
     singer: 'Praneetha & Vani'
   }, {
     name: "Hari Om Namah Shivaya ",
@@ -1097,6 +1230,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "35:18",
+    gender: "M",
     singer: 'Charan'
   }, {
     name: "Ram (2) Bhajaman Hare Hare",
@@ -1106,6 +1240,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "37:50",
+    gender: "F",
     singers: 'Geetha,Jyothi & Eshwari'
   }, {
     name: "Vittala Narayana",
@@ -1115,6 +1250,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-08",
     startTime: "40:21",
+    gender: "F",
     singer: 'Lavanya'
   },
   // 22 march 2206
@@ -1124,6 +1260,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "0:05",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -1132,6 +1269,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "4:22",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1140,6 +1278,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "8:35",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari"
   },
   {
@@ -1148,6 +1287,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "11:23",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
@@ -1156,6 +1296,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "15:53",
+    gender: "F",
     singer: "Sai Harshitha & Sai Sri"
   },
   {
@@ -1164,6 +1305,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "19:38",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -1172,6 +1314,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "23:35",
+    gender: "F",
     singer: "Chandini & Praneetha"
   },
   {
@@ -1180,6 +1323,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "28:22",
+    gender: "M",
     singer: "Santosh"
   },
   {
@@ -1188,6 +1332,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "33:15",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -1196,6 +1341,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "36:52",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1204,6 +1350,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "39:20",
+    gender: "M",
     singer: "G.Srinivas"
   },
   {
@@ -1212,6 +1359,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-03-22",
     startTime: "45:31",
+    gender: "M",
     singer: "Sai Karthik"
   },
   //5th apr 2026
@@ -1221,6 +1369,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "0:01",
+    gender: "F",
     singer: 'Lavanya'
   },
   {
@@ -1229,6 +1378,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "3:32",
+    gender: "M",
     singer: 'A.Srinivas'
   },
   {
@@ -1237,6 +1387,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "7:33",
+    gender: "F",
     singer: 'Vidya'
   },
   {
@@ -1245,6 +1396,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "10:08",
+    gender: "M",
     singer: 'Abhishek'
   },
   {
@@ -1261,6 +1413,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "19:35",
+    gender: "M",
     singer: 'Lal'
   },
   {
@@ -1269,6 +1422,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "23:15",
+    gender: "F",
     singer: 'Sowmya'
   },
   {
@@ -1277,6 +1431,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "25:48",
+    gender: "M",
     singer: 'Sai Karthik'
   },
   {
@@ -1285,6 +1440,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "28:05",
+    gender: "F",
     singer: 'Praneetha & Yoshitha'
   },
   {
@@ -1293,6 +1449,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "31:58",
+    gender: "M",
     singer: 'Eshwar'
   },
   {
@@ -1301,6 +1458,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "34:05",
+    gender: "F",
     singer: 'Vathsalya & Sai Shruthi'
   },
   {
@@ -1309,6 +1467,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-05",
     startTime: "36:44",
+    gender: "M",
     singer: 'Swaroop'
   },
   {
@@ -1326,6 +1485,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "0:01",
+    gender: "F",
     singer: 'Gayathri',
   },
    {
@@ -1334,6 +1494,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "2:30",
+    gender: "M",
     singer: 'Lal',
   },
    {
@@ -1342,6 +1503,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "6:26",
+    gender: "F",
     singer: 'Sunitha',
   },
    {
@@ -1350,6 +1512,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "10:38",
+    gender: "M",
     singer: 'Sai Karthik',
   },
    {
@@ -1358,6 +1521,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "15:33",
+    gender: "F",
     singer: 'Lavanya',
   },
    {
@@ -1366,6 +1530,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "19:03",
+    gender: "M",
     singer: 'Swaroop',
   },
    {
@@ -1374,6 +1539,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "23:26",
+    gender: "F",
     singer: 'Vidya & Vani',
   },
    {
@@ -1382,6 +1548,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "27:00",
+    gender: "M",
     singer: 'G.Srinivas',
   },
    {
@@ -1390,6 +1557,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "31:37",
+    gender: "F",
     singers: 'Geetha,Jyothi & Eshwari',
   },
    {
@@ -1398,6 +1566,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "34:08",
+    gender: "M",
     singer: 'Eshwar',
   },
    {
@@ -1406,6 +1575,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "36:11",
+    gender: "F",
     singer: 'Yoshitha & Vathsalya',
   },
    {
@@ -1414,6 +1584,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "38:33",
+    gender: "M",
     singer: 'Venu',
   },
    {
@@ -1422,6 +1593,7 @@ const sundayBhajansRawData = [
     day: "sunday",
     dateSung: "2026-04-19",
     startTime: "41:37",
+    gender: "M",
     singer: 'Sridhar',
   },
   // 26th April 2026
@@ -1430,6 +1602,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "0:01",
+    gender: "M",
     singer: "G.Srinivas"
   },
   {
@@ -1437,6 +1610,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "2:56",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -1444,6 +1618,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "6:24",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari"
   },
   {
@@ -1451,6 +1626,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "9:52",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1458,6 +1634,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "13:59",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
@@ -1465,6 +1642,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "18:48",
+    gender: "F",
     singer: "Gayathri"
   },
   {
@@ -1472,6 +1650,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "21:48",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -1479,6 +1658,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "25:34",
+    gender: "M",
     singer: "G.Srinivas"
   },
   {
@@ -1486,6 +1666,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "28:40",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1493,6 +1674,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-04-26",
     startTime: "30:45",
+    gender: "M",
     singer: "Sai Karthik"
   },
   //17th May 2026
@@ -1502,6 +1684,7 @@ const sundayBhajansRawData = [
     shruthi: { gents: "2P"},
     dateSung: "2026-05-17",
     startTime: "0:00",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
@@ -1509,6 +1692,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-17",
     startTime: "3:50",
+    gender: "M",
     singer: "Neeraj"
   },
   {
@@ -1516,6 +1700,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-17",
     startTime: "7:00",
+    gender: "M",
     singer: "Neeraj"
   },
   {
@@ -1523,6 +1708,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-17",
     startTime: "11:30",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1530,6 +1716,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-17",
     startTime: "15:10",
+    gender: "F",
     singer: "Praneetha & Vani"
   },
   //24th May 2026
@@ -1538,6 +1725,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "0:01",
+    gender: "M",
     singer: "G.Srinivas"
   },
    {
@@ -1545,6 +1733,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "4:14",
+    gender: "F",
     singer: "Lavanya"
   },
    {
@@ -1553,6 +1742,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "9:00",
+    gender: "M",
     singer: "Sai Karthik"
   },
    {
@@ -1560,6 +1750,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "13:21",
+    gender: "F",
     singer: "Sahiti"
   },
    {
@@ -1567,6 +1758,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "18:13",
+    gender: "M",
     singer: "A.Srinivas"
   },
    {
@@ -1574,6 +1766,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "24:44",
+    gender: "F",
     singer: "Yoshitha & Vani"
   },
     {
@@ -1581,6 +1774,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "27:50",
+    gender: "M",
     singer: "Lal"
   },
     {
@@ -1588,6 +1782,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "31:40",
+    gender: "F",
     singer: "Praneetha & Vani"
   },
 
@@ -1596,6 +1791,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "34:52",
+    gender: "M",
     singer: "Neeraj"
   },
    {
@@ -1603,6 +1799,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "38:53",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari"
   },
    {
@@ -1610,6 +1807,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "42:20",
+    gender: "M",
     singer: "Sridhar"
   },
    {
@@ -1617,6 +1815,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "45:40",
+    gender: "F",
     singer: "Vathsalya & Sai Shruthi"
   },
    {
@@ -1624,6 +1823,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "48:18",
+    gender: "M",
     singer: "Eshwar"
   },
    {
@@ -1631,6 +1831,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "50:16",
+    gender: "F",
     singer: "Divya & L.Gayatri"
   },
    {
@@ -1638,6 +1839,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "52:57",
+    gender: "M",
     singer: "G.Srinivas"
   },
    {
@@ -1645,6 +1847,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-24",
     startTime: "56:14",
+    gender: "M",
     singer: "Neeraj"
   },
   //31st May 2026
@@ -1653,6 +1856,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "0:01",
+    gender: "F",
     singer: "Lavanya"
   },
    {
@@ -1660,6 +1864,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "4:28",
+    gender: "M",
     singer: "Lal"
   },
    {
@@ -1667,6 +1872,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "9:45",
+    gender: "F",
     singer: "Gayathri"
   },
    {
@@ -1674,6 +1880,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "14:00",
+    gender: "M",
     singer: "Neeraj"
   },
    {
@@ -1681,6 +1888,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "18:36",
+    gender: "F",
     singer: "Sahiti"
   },
    {
@@ -1688,6 +1896,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "22:21",
+    gender: "M",
     singer: "Sai Karthik"
   },
    {
@@ -1695,6 +1904,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "27:30",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari"
   },
    {
@@ -1702,6 +1912,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "30:42",
+    gender: "M",
     singer: "G.Srinivas"
   },
    {
@@ -1709,6 +1920,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "36:12",
+    gender: "F",
     singer:"Yoshitha & Sai Harshitha"
   },
    {
@@ -1716,6 +1928,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "39:15",
+    gender: "M",
     singer: "Sridhar"
   },
    {
@@ -1723,6 +1936,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-05-31",
     startTime: "42:34",
+    gender: "M",
     singer: "Neeraj"
   },
   //14th June 2026
@@ -1731,6 +1945,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "0:05",
+    gender: "F",
     singer: "Sahiti"
   },
   {
@@ -1738,6 +1953,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "6:48",
+    gender: "M",
     singer: "Abhishek"
   },
   {
@@ -1745,6 +1961,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "11:39",
+    gender: "F",
     singer: "Gayathri"
   },
   {
@@ -1752,6 +1969,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "15:01",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -1759,6 +1977,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "18:41",
+    gender: "F",
     singer: "Vathsalya"
   },
   {
@@ -1766,6 +1985,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "22:35",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1773,6 +1993,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "25:42",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari"
   },
   {
@@ -1780,6 +2001,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "27:40",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -1787,6 +2009,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "29:36",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -1794,6 +2017,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-14",
     startTime: "31:25",
+    gender: "M",
     singer: "Venu & Sridhar"
   },
   //21st June 2026
@@ -1802,6 +2026,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "0:15",
+    gender: "M",
     singer: "Sharat"
   },
   {
@@ -1809,6 +2034,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "3:54",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -1816,6 +2042,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "7:17",
+    gender: "F",
     singer: "Sai Shruthi & Vathsalya"
   },
   {
@@ -1823,6 +2050,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "10:05",
+    gender: "M",
     singer: "Venu"
   },
   {
@@ -1830,6 +2058,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "14:23",
+    gender: "M",
     singer: "G.Srinivas"
   },
   {
@@ -1837,6 +2066,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "18:35",
+    gender: "F",
     singer: "Sunitha"
   },
   {
@@ -1844,6 +2074,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "21:27",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -1851,6 +2082,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "23:38",
+    gender: "M",
     singer: "Sharat"
   },
   {
@@ -1858,6 +2090,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-21",
     startTime: "26:54",
+    gender: "F",
     singer: "Sunitha"
   },
   //28th June 2026
@@ -1866,6 +2099,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "0:06",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -1873,6 +2107,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "4:37",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -1880,6 +2115,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "8:47",
+    gender: "M",
     singer: "Ganapathi"
   },
   {
@@ -1887,6 +2123,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "15:23",
+    gender: "F",
     singer: "Sahiti"
   },
   {
@@ -1894,6 +2131,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "19:56",
+    gender: "M",
     singer: "Abhishek"
   },
   {
@@ -1901,6 +2139,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "23:23",
+    gender: "F",
     singer: "Yoshitha & Sai Shruthi"
   },
   {
@@ -1908,6 +2147,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "29:06",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -1915,6 +2155,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "33:57",
+    gender: "F",
     singer: "Chandini & Harshitha"
   },
   {
@@ -1922,6 +2163,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "37:46",
+    gender: "M",
     singer: "Venu"
   },
   {
@@ -1929,6 +2171,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "41:33",
+    gender: "F",
     singer: "Praneetha & Vani"
   },
   {
@@ -1936,6 +2179,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-06-28",
     startTime: "43:37",
+    gender: "M",
     singer: "Sridhar"
   },
 
@@ -1945,24 +2189,28 @@ const sundayBhajansRawData = [
     day: "Sunday",
     shruthi: { gents: "6P" },
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
     name: "Gurudeva Priya Deva Sai Deva Dayamaya",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "Lal"
   },
   {
     name: "Amba Mandahasa Vadani",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "F",
     singers: "Sai Harshitha & Vathsalya"
   },
   {
     name: "Jaya Jagadeesha Harey Jaya Govinda Harey",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -1970,30 +2218,35 @@ const sundayBhajansRawData = [
     day: "Sunday",
     shruthi: { gents: "2P" },
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
     name: "Aao Aao Sai Pyaare",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "F",
     singers: "Praneetha & Vani"
   },
   {
     name: "Guru Nanak Ji Ki Jai Jai Kaar",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "Lal"
   },
   {
     name: "Jai Sairam Jai Sairam",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "F",
     singers: "Sai Shruthi & Vathsalya"
   },
   {
     name: "Hey Viswa Pala Gopala",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -2001,18 +2254,21 @@ const sundayBhajansRawData = [
     day: "Sunday",
     shruthi: { gents: "4P" },
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
     name: "Hari Narayana Govinda Jaya Narayana Gopala",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "F",
     singers: "Geetha & Vathsalya"
   },
   {
     name: "Sai Baba Bolo",
     day: "Sunday",
     dateSung: "2026-07-12",
+    gender: "M",
     singer: "A.Srinivas"
   },
   //2nd Aug 2026
@@ -2021,6 +2277,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "0:39",
+    gender: "M",
     singer: "Swaroop"
   },
   {
@@ -2028,6 +2285,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "4:49",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -2035,6 +2293,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "9:12",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari"
   },
   {
@@ -2042,6 +2301,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "12:18",
+    gender: "M",
     singer: "Abhishek"
   },
   {
@@ -2049,6 +2309,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "15:35",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -2056,6 +2317,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "20:16",
+    gender: "F",
     singers: "Yoshitha & Vani"
   },
   {
@@ -2063,6 +2325,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "23:56",
+    gender: "M",
     singer: "Venu"
   },
   {
@@ -2070,6 +2333,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "29:08",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -2077,6 +2341,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "31:27",
+    gender: "F",
     singers: "Praneetha & Vani"
   },
   {
@@ -2090,6 +2355,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "37:57",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -2097,6 +2363,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-02",
     startTime: "39:36",
+    gender: "M",
     singers: "Abhishek & Swaroop"
   },
   //23rd Aug 2026 Eve
@@ -2105,6 +2372,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "0:39",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -2112,6 +2380,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "4:04",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -2119,6 +2388,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "8:27",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -2126,6 +2396,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "11:58",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
@@ -2133,6 +2404,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "16:34",
+    gender: "M",
     singer: "Abhishek"
   },
   {
@@ -2140,6 +2412,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "21:24",
+    gender: "F",
     singers: "Lavanya & Vani"
   },
   {
@@ -2147,6 +2420,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "25:16",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -2154,6 +2428,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "27:34",
+    gender: "M",
     singer: "Venu"
   },
   {
@@ -2167,6 +2442,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "34:58",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -2174,6 +2450,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "36:54",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -2181,6 +2458,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "39:34",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -2188,6 +2466,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-08-23",
     startTime: "43:10",
+    gender: "M",
     singer: "Lal"
   },
 
@@ -2197,6 +2476,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "0:40",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -2204,6 +2484,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "5:40",
+    gender: "F",
     singer: "Sai Shruthi & Vathsalya"
   },
   {
@@ -2211,6 +2492,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "9:51",
+    gender: "M",
     singer: "Venu"
   },
   {
@@ -2218,6 +2500,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "13:23",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -2225,6 +2508,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "18:07",
+    gender: "M",
     singer: "Ganapathi"
   },
   {
@@ -2232,6 +2516,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "22:02",
+    gender: "F",
     singer: "Vani & Praneetha"
   },
   {
@@ -2239,6 +2524,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "26:19",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
@@ -2246,6 +2532,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "29:25",
+    gender: "F",
     singer: "Yoshitha & Vani"
   },
   {
@@ -2253,6 +2540,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "32:52",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -2260,6 +2548,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "35:18",
+    gender: "F",
     singer: "Geetha, Jyothi & Eshwari"
   },
   {
@@ -2267,6 +2556,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "37:23",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -2274,6 +2564,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "39:21",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -2281,6 +2572,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-20",
     startTime: "41:58",
+    gender: "M",
     singer: "Venu & A.Srinivas"
   },
 
@@ -2290,6 +2582,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "0:40",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -2297,6 +2590,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "4:50",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -2304,6 +2598,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "10:40",
+    gender: "F",
     singer: "Geetha & Jyothi"
   },
   {
@@ -2311,6 +2606,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "13:30",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -2318,6 +2614,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "20:41",
+    gender: "F",
     singer: "Vathsalya & Vani"
   },
   {
@@ -2325,6 +2622,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "24:27",
+    gender: "M",
     singer: "Sai Karthik"
   },
   {
@@ -2332,6 +2630,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "28:51",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -2339,6 +2638,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "32:38",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -2346,6 +2646,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "36:20",
+    gender: "F",
     singer: "Vani & Vathsalya"
   },
   {
@@ -2353,6 +2654,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "39:14",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -2360,6 +2662,7 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "41:28",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -2367,7 +2670,400 @@ const sundayBhajansRawData = [
     day: "Sunday",
     dateSung: "2026-09-27",
     startTime: "43:44",
+    gender: "M",
     singer: "A.Srinivas"
+  },
+  // 4 Oct 2026
+  {
+    name: "Vigna Vinashaka gananatha",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "0:40",
+    gender: "M",
+    singer: "Venu"
+  },
+  {
+    name: "Allah Sai Maula Sai",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "4:51",
+    gender: "F",
+    singer: "Lavanya"
+  },
+  {
+    name: "Jagadodharini Mata Durga",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "8:59",
+    gender: "M",
+    singer: "Sridhar"
+  },
+  {
+    name: "Jai Sairam Jai Sairam Premavatara Sai Avatara",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "13:14",
+    gender: "F",
+    singer: "Sai Shruthi & Vathsalya"
+  },
+  {
+    name: "Manmandir Mein Rajadhiraja",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "17:14",
+    gender: "M",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Shankara Naama Bhajo",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "20:46",
+    gender: "F",
+    singer: "Vani & Praneetha"
+  },
+  {
+    name: "Lakshmi Sri Lakshmi Ramana Narayana",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "23:59",
+    gender: "M",
+    singer: "Lal"
+  },
+  {
+    name: "Sriram jayaram Jaya Jaya Ram",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "28:33",
+    singer: ""
+  },
+  {
+    name: "Madhuvan Murali Waala",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "31:57",
+    gender: "M",
+    singer: "Eshwar"
+  },
+  {
+    name: "Nartana Sundara Nataraja",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "34:43",
+    gender: "F",
+    singer: "Lavanya"
+  },
+  {
+    name: "Bolo Narayana Jai jai Vittala",
+    day: "Sunday",
+    dateSung: "2026-10-04",
+    startTime: "38:25",
+    gender: "M",
+    singer: "Venu & A.Srinivas"
+  },
+  // 18 Oct 2026
+  {
+    name: "Sri Ganesha Vinayaka",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "0:33",
+    gender: "F",
+    singer: "Lavanya"
+  },
+  {
+    name: "Mangala Karini Sai Janani",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "3:53",
+    gender: "M",
+    singer: "Venu"
+  },
+  {
+    name: "Maata Maheshwari Tribhuvana Janani",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "7:35",
+    gender: "M",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Dayasudha Barsaao Maata",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "11:54",
+    gender: "F",
+    singer: "Sai Shruthi & Vathsalya"
+  },
+  {
+    name: "Devi bhavani Jagat Janani",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "15:20",
+    gender: "M",
+    singer: "Sridhar"
+  },
+  {
+    name: "Amba Parameshwari Akhilandeshwari",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "19:05",
+    gender: "M",
+    singer: "Eshwar"
+  },
+  {
+    name: "Saishwari Amba Jagadeeshwari",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "21:03",
+    gender: "F",
+    singer: "Yoshitha, Vani & Praneetha"
+  },
+  {
+    name: "Bhairavi Ambe Bhavaani",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "23:51",
+    gender: "M",
+    singer: "Lal"
+  },
+  {
+    name: "Devi Sai Maa Devi Saraswati Maa",
+    day: "Sunday",
+    dateSung: "2026-10-18",
+    startTime: "26:34",
+    gender: "M",
+    singer: "Venu & A.Srinivas"
+  },
+  // 29 Nov 2026
+  {
+    name: "Tumaho Vigna Vinasha Ganesha",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "0:40",
+    gender: "F",
+    singer: "Lavanya"
+  },
+  {
+    name: "Jaya Guru Prabho Sai Deva",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "4:30",
+    gender: "M",
+    singer: "Sridhar"
+  },
+  {
+    name: "Vidya Dayini Bhagavathi",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "7:38",
+    gender: "F",
+    singer: "Sunitha"
+  },
+  {
+    name: "Jaya Jaya Raghunandana Jaya Janaki Jeevana",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "10:38",
+    gender: "M",
+    singer: "Venu"
+  },
+  {
+    name: "Bhaktavatsala Teronam O Sai",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "15:15",
+    gender: "F",
+    singer: "Sahiti"
+  },
+  {
+    name: "Bramhanda Nayaka Baba",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "19:12",
+    gender: "M",
+    singer: "Sai Karthik"
+  },
+  {
+    name: "Rama Naama Tarakam Sada Bhajorey",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "24:37",
+    singer: ""
+  },
+  {
+    name: "Sundara Shyama Murari Sai",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "27:44",
+    gender: "M",
+    singer: "Nagasai"
+  },
+  {
+    name: "Ramakrishna vasudeva Narayana Hari hari",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "31:02",
+    singer: ""
+  },
+  {
+    name: "Sarva Dharma Priya Deva",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "33:00",
+    gender: "M",
+    singer: "G.Srinivas"
+  },
+  {
+    name: "Panduranga Vittala jai Pandarinatha Vittala",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "36:25",
+    gender: "F",
+    singer: "Geetha & Jyothi"
+  },
+  {
+    name: "jai jai Jai manamohana Jai Jai Jai Madhusudana",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "39:34",
+    gender: "M",
+    singer: "Eshwar"
+  },
+  {
+    name: "Shankara (2) Sambasadashiva Shankara (2) Shambho",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "41:49",
+    gender: "F",
+    singer: "Sahiti"
+  },
+  {
+    name: "Alakniranjana Bhava Bhaya bhanjana",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "46:08",
+    gender: "M",
+    singer: "Sekhar"
+  },
+  {
+    name: "Bhashma Vibhushita Bhavani Shankara",
+    day: "Sunday",
+    dateSung: "2026-11-29",
+    startTime: "48:05",
+    gender: "M",
+    singer: "Nagasai & Sai Karthik"
+  },
+  // 6 Dec 2026
+  {
+    name: "Jaya (4) Gajanana",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "0:42",
+    gender: "M",
+    singer: "Lal"
+  },
+  {
+    name: "Manasa Bhajarey Guru Charanam",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "4:11",
+    gender: "F",
+    singer: "Lavanya"
+  },
+  {
+    name: "Jaya Maa (2) Dayakaro Sai maa",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "8:20",
+    gender: "M",
+    singer: "Venu"
+  },
+  {
+    name: "Sitarama Sri Raghurama",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "12:56",
+    gender: "F",
+    singer: "Sunitha"
+  },
+  {
+    name: "Antaryaami Sai",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "16:51",
+    gender: "M",
+    singer: "Sai Karthik"
+  },
+  {
+    name: "Chitta Raja Chitta Raja",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "22:19",
+    gender: "F",
+    singer: "Sahiti"
+  },
+  {
+    name: "Om NamahShivaya Namah Om (2)",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "26:00",
+    gender: "M",
+    singer: "Sridhar"
+  },
+  {
+    name: "Krishna Rama Gokula Nandana Gopala",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "31:06",
+    gender: "F",
+    singer: "Praneetha & Vani"
+  },
+  {
+    name: "Hari Hari Sri Narayana Jai Sairam",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "34:15",
+    gender: "M",
+    singer: "A.Srinivas"
+  },
+  {
+    name: "Gopala Radhe krishna Govinda (2) Gopal",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "38:21",
+    gender: "F",
+    singer: ""
+  },
+  {
+    name: "Jaya Sri Radhe Jaya Nanda Nandana",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "42:15",
+    gender: "M",
+    singer: "Eshwar"
+  },
+  {
+    name: "Shiva(4) Shiridipurishwara",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "44:16",
+    gender: "F",
+    singer: "Sahiti"
+  },
+  {
+    name: "Gowri nathaya Vishwanathaya",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "48:29",
+    singer: ""
+  },
+  {
+    name: "Aao Pyarey Nayan Hamarey",
+    day: "Sunday",
+    dateSung: "2026-12-06",
+    startTime: "54:08",
+    gender: "M",
+    singer: "Abhishek"
   },
 
 ]

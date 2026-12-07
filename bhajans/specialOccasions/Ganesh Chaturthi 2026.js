@@ -5,6 +5,7 @@ const ganeshChaturthi2026RawData = [
     dateSung: "2026-09-14",
     programme: "bhajans",
     startTime: "0:40",
+    gender: "M",
     singer: "Lal"
   },
   {
@@ -13,6 +14,7 @@ const ganeshChaturthi2026RawData = [
     dateSung: "2026-09-14",
     programme: "bhajans",
     startTime: "5:10",
+    gender: "M",
     singers: "Venu & A.Srinivas"
   },
   {
@@ -21,6 +23,7 @@ const ganeshChaturthi2026RawData = [
     dateSung: "2026-09-14",
     programme: "bhajans",
     startTime: "9:37",
+    gender: "F",
     singers: "Geetha,Eshwari & Jyothi"
   },
   {
@@ -29,6 +32,7 @@ const ganeshChaturthi2026RawData = [
     dateSung: "2026-09-14",
     programme: "bhajans",
     startTime: "12:05",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -37,6 +41,7 @@ const ganeshChaturthi2026RawData = [
     dateSung: "2026-09-14",
     programme: "bhajans",
     startTime: "14:27",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -45,6 +50,7 @@ const ganeshChaturthi2026RawData = [
     dateSung: "2026-09-14",
     programme: "bhajans",
     startTime: "17:50",
+    gender: "F",
     singer: "Lavanya"
   },
   {

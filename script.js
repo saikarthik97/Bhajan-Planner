@@ -15,6 +15,7 @@ const bhajansDatabase = [
   ...gurupoornima2026RawData,
   ...aaradhana2026RawData,
   ...ganeshChaturthi2026RawData,
+  ...dussehra2026RawData,
 ].map((bhajan, index) => ({ id: index + 1, ...bhajan }));
 
 const festivalDates = {
@@ -25,6 +26,7 @@ const festivalDates = {
   "2026-04-24": "Festival - Aaradhana Mahotsavam",
   "2026-07-29": "Festival - Guru Poornima",
   "2026-09-14": "Festival - Ganesh Chaturthi",
+  "2026-10-20": "Festival - Dussehra",
 };
 
 function getFestivalName(dateString) {
@@ -151,6 +153,16 @@ function clearNameSearch() {
   if (clearBtn) clearBtn.classList.remove("visible");
 }
 
+// Spelling-tolerant key so variants like "Partipurisha"/"Parthipurisha" or
+// "Vaasa"/"vasa" count as the same bhajan when picking the latest entry.
+function bhajanNameKey(name) {
+  return name
+    .toLowerCase()
+    .replace(/th/g, "t")
+    .replace(/[^a-z]/g, "")
+    .replace(/(.)\1+/g, "$1");
+}
+
 function performSearch(searchTerm, resultsContainer, loadingIndicator) {
   if (loadingIndicator) loadingIndicator.classList.remove("active");
   if (!searchTerm) { resultsContainer.innerHTML = ""; return; }
@@ -160,23 +172,43 @@ function performSearch(searchTerm, resultsContainer, loadingIndicator) {
     return;
   }
 
-  const searchCompact = searchTerm.replace(/\s+/g, "");
+  // Match on the spelling-tolerant key so "Partipurisha" finds "Parthipurisha"
+  const searchCompact = bhajanNameKey(searchTerm);
   const filteredResults = bhajansDatabase.filter((bhajan) => {
     if (!bhajan.name) return false;
-    const nameCompact = bhajan.name.toLowerCase().replace(/\s+/g, "");
+    const nameCompact = bhajanNameKey(bhajan.name);
     const threshold = Math.ceil(nameCompact.length * 0.4);
     return searchCompact.length >= threshold && nameCompact.includes(searchCompact);
   });
 
-  // Keep only the most recently sung entry per unique bhajan name
+  // Keep only the most recently sung entry per unique bhajan name, and
+  // remember every entry so we can list who else sang it in the last 3 months.
   const latestByName = {};
+  const allByName = {};
   filteredResults.forEach((bhajan) => {
-    const key = bhajan.name.toLowerCase();
+    const key = bhajanNameKey(bhajan.name);
+    (allByName[key] = allByName[key] || []).push(bhajan);
     if (!latestByName[key] || bhajan.dateSung > latestByName[key].dateSung) {
       latestByName[key] = bhajan;
     }
   });
-  const results = Object.values(latestByName);
+  const results = Object.keys(latestByName).map((key) => ({ bhajan: latestByName[key], key }));
+
+  const cutoffDate = new Date();
+  cutoffDate.setMonth(cutoffDate.getMonth() - 3);
+  const cutoff = cutoffDate.toISOString().slice(0, 10);
+  const recentOthers = (key, latest) => {
+    const seen = new Set([latest.dateSung + "|" + (latest.singer || latest.singers || "")]);
+    return allByName[key]
+      .filter((b) => b.dateSung >= cutoff && (b.singer || b.singers))
+      .sort((a, b) => (a.dateSung < b.dateSung ? 1 : -1))
+      .filter((b) => {
+        const id = b.dateSung + "|" + (b.singer || b.singers);
+        if (seen.has(id)) return false;
+        seen.add(id);
+        return true;
+      });
+  };
 
   if (results.length === 0) {
     resultsContainer.innerHTML = `<div class="live-result-item no-results">No bhajans found matching "${searchTerm}"</div>`;
@@ -186,7 +218,8 @@ function performSearch(searchTerm, resultsContainer, loadingIndicator) {
   const hasAudioSet = new Set(bhajanAudios.map((a) => a.date));
   resultsContainer.innerHTML =
     `<div class="search-result-count">${results.length} bhajan${results.length > 1 ? "s" : ""} found</div>` +
-    results.map((bhajan) => {
+    results.map(({ bhajan, key }) => {
+      const others = recentOthers(key, bhajan);
       const hasAudio = hasAudioSet.has(bhajan.dateSung);
       const hasYoutube = !hasAudio && bhajanYoutubeLinks.some((y) => y.date === bhajan.dateSung);
       const rowClick = hasAudio
@@ -210,6 +243,7 @@ function performSearch(searchTerm, resultsContainer, loadingIndicator) {
             <span class="last-sung-date">${formatDate(bhajan.dateSung)}</span>
             ${(bhajan.singer || bhajan.singers) ? `<span class="last-sung-by">by <strong>${bhajan.singer || bhajan.singers}</strong></span>` : ""}
           </div>
+          ${others.length ? `<div class="name-search-also-sung"><span class="also-sung-label">Also sung in last 3 months</span>${others.map((o) => `<span class="also-sung-item">${formatDate(o.dateSung)} &middot; <strong>${o.singer || o.singers}</strong></span>`).join("")}</div>` : ""}
         </div>
       `;
     }).join("");
@@ -220,13 +254,6 @@ function performSearch(searchTerm, resultsContainer, loadingIndicator) {
 // Populates gents/ladies singer dropdowns, filters bhajans by selected singer,
 // and builds the singer results list with clickable audio rows.
 // ============================================================================
-
-const GENTS_SINGERS = new Set([
-  "A.Srinivas", "Abhishek", "Abhiram", "Ankit", "Charan", "Eshwar", "G.Srinivas",
-  "Lal", "Ganapathi", "Sai Karthik", "Ramakrishna", "Santosh", "Shantha Krishna",
-  "Sharath", "Sharat", "Neeraj", "Sridhar", "Swaroop", "Venu",
-  "Abhishek & Swaroop", "Sai Karthik & Abhishek", "Abhishek, Swaroop & Sai Karthik",
-].map((s) => s.toLowerCase()));
 
 let currentSingerFilter = null;
 let currentSingerResults = [];
@@ -252,23 +279,56 @@ function getBhajanSingerEntries(bhajan) {
   return special ? [special.display] : names;
 }
 
+// Each bhajan carries a single `gender` field: "M" (gents) or "F" (ladies).
+// It applies to every singer on the entry - duets are always all-gents or all-ladies.
+// "G" is also accepted as gents.
+// Returns [{ name, gender }] for the bhajan's individual singers.
+function getBhajanSingerGenders(bhajan) {
+  const raw = (bhajan.singers || bhajan.singer || "").trim();
+  if (!raw) return [];
+  const g = String(bhajan.gender || "").trim().toUpperCase();
+  const gender = g === "M" || g === "G" ? "M" : g === "F" ? "F" : null;
+  return splitSingerNames(raw).map((name) => ({ name, gender }));
+}
+
 function populateSingerDropdown() {
   const gentsSelect = document.getElementById("singerFilterGents");
   const ladiesSelect = document.getElementById("singerFilterLadies");
   if (!gentsSelect || !ladiesSelect) return;
+
+  // Gender comes only from the `gender` field on the bhajan entries.
+  const genderByName = new Map();
+  bhajansDatabase.forEach((bhajan) => {
+    getBhajanSingerGenders(bhajan).forEach(({ name, gender }) => {
+      if (gender && !genderByName.has(name.toLowerCase())) genderByName.set(name.toLowerCase(), gender);
+    });
+  });
 
   const allSingers = new Set();
   bhajansDatabase.forEach((bhajan) => {
     getBhajanSingerEntries(bhajan).forEach((s) => allSingers.add(s));
   });
 
+  const genderOf = (singer) => {
+    const direct = genderByName.get(singer.toLowerCase());
+    if (direct) return direct;
+    // Special combined group: use its first member's gender
+    const group = SPECIAL_SINGER_GROUPS.find((g) => g.display === singer);
+    return group ? genderByName.get(group.key.split(",")[0]) : null;
+  };
+
   Array.from(allSingers)
     .sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()))
     .forEach((singer) => {
+      const gender = genderOf(singer);
+      if (!gender) {
+        console.warn(`No gender set for singer "${singer}" - add gender: "M" or "F" to their bhajan entry.`);
+        return;
+      }
       const option = document.createElement("option");
       option.value = singer;
       option.textContent = singer;
-      (GENTS_SINGERS.has(singer.toLowerCase()) ? gentsSelect : ladiesSelect).appendChild(option);
+      (gender === "M" ? gentsSelect : ladiesSelect).appendChild(option);
     });
 }
 

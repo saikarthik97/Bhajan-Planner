@@ -5,6 +5,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "0:37",
+    gender: "F",
     singer: "Lavanya"
   },
   {
@@ -13,6 +14,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "4:39",
+    gender: "M",
     singer: "Abhishek"
   },
   {
@@ -21,6 +23,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "9:13",
+    gender: "F",
     singer: "Sai Shruthi"
   },
   {
@@ -29,6 +32,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "13:15",
+    gender: "F",
     singers: "Eshwari & Jyothi"
   },
   {
@@ -37,6 +41,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "15:35",
+    gender: "M",
     singer: "A.Srinivas"
   },
   {
@@ -45,6 +50,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "19:32",
+    gender: "F",
     singer: "Chamundeshwari"
   },
   {
@@ -53,6 +59,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "23:00",
+    gender: "M",
     singer: "Eshwar"
   },
   {
@@ -61,6 +68,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "25:05",
+    gender: "F",
     singers: "Geetha & Eshwari"
   },
   {
@@ -69,6 +77,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "27:37",
+    gender: "M",
     singer: "Venu"
   },
   {
@@ -77,6 +86,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "32:39",
+    gender: "F",
     singers: "Nivedita & Sai Shruthi"
   },
   {
@@ -85,6 +95,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "34:48",
+    gender: "M",
     singer: "Sridhar"
   },
   {
@@ -93,6 +104,7 @@ const gurupoornima2026RawData = [
     dateSung: "2026-07-29",
     programme: "bhajans",
     startTime: "38:18",
+    gender: "M",
     singer: "Abhishek"
   }
 ]
