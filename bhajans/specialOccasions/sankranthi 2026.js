@@ -5,6 +5,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "00:01",
+        gender: "M",
         singer: "Sai Karthik"
     },
     {
@@ -13,6 +14,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "07:00",
+        gender: "F",
         singer: "Chandini & Vathsalya"
     },
     {
@@ -21,6 +23,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "12:06",
+        gender: "M",
         singer: "A.Srinivas"
     },
     {
@@ -29,6 +32,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "15:44",
+        gender: "F",
         singer: "Lavanya"
     },
     {
@@ -37,6 +41,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "21:08",
+        gender: "M",
         singer: "Abhishek"
     },
     {
@@ -45,6 +50,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "25:36",
+        gender: "F",
         singer: "Vathsalya & Sai Shruthi"
     },
     {
@@ -53,6 +59,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "27:30",
+        gender: "M",
         singer: "Shantha Krishna"
     },
     {
@@ -61,6 +68,7 @@ const sankranthi2026 = [
         day: "Thursday",
         dateSung: "2026-01-15",
         startTime: "30:41",
+        gender: "M",
         singer: "Charan"
     }
 ]

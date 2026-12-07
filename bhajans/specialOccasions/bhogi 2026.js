@@ -5,6 +5,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "00:01",
+    gender: "F",
     singer: "Vathsalya & Sai Shruthi",
   },
   {
@@ -13,6 +14,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "03:13",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -21,6 +23,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "05:55",
+    gender: "F",
     singer: "Chandini & Yoshitha",
   },
   {
@@ -29,6 +32,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "09:10",
+    gender: "F",
     singers: "Geetha,Jyothi & Eshwari",
   },
   {
@@ -37,6 +41,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "13:02",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -45,6 +50,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "16:14",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -53,6 +59,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "19:04",
+    gender: "F",
     singer: "Chamundeshwari & Vathsalya"
   },
   {
@@ -61,6 +68,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "22:54",
+    gender: "M",
     singer: "A.Srinivas",
   },
   {
@@ -69,6 +77,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "25:11",
+    gender: "F",
     singer: "Vathsalya & Sai Shruthi"
   },
   {
@@ -77,6 +86,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "27:18",
+    gender: "F",
     singer: "Yoshitha & Chandini",
   },
   {
@@ -85,6 +95,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "30:36",
+    gender: "M",
     singer: "G.Srinivas",
   },
   {
@@ -93,6 +104,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "32:53",
+    gender: "F",
     singer: "Lavanya",
   },
   {
@@ -101,6 +113,7 @@ const bhogi2026RawData = [
     day: "Wednesday",
     dateSung: "2026-01-14",
     startTime: "36:14",
+    gender: "M",
     singer: "A.Srinivas",
   },
 ];
